@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="icon" href="/src/pages/icon/logo EVENIA.jpeg" type="image/png">
+    <title>Liste des évènements</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li id="logoSite"><a href="/index.html">😎EVENIA</a></li>
+                <li class="menu"><a href="/src/pages/CreerEvenement.html">Créer un Évènement</a></li>
+                <li class="menu"><a href="/src/pages/ListerUtilisateur.html">Lister les Utilisateurs</a></li>
+                <li class="menu"><a href="/src/pages/ListerInscription.html">Lister les inscriptions</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Liste des Évènements</h1>
+        <table id="table_event">
+            <thead>
+                <tr>
+                    <th>Titre</th>
+                    <th>Description</th>
+                    <th>Date</th>
+                    <th>Lieu</th>
+                    <th>Catégorie</th>
+                    <th>Capacité Maximal</th>
+                    <th>Participants Inscrits</th>
+                    <th>Statut</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+            </tbody>
+        </table>
+    <!-- Filtrage du tableau des évènements -->
+    <div class="filtre">
+        <h2>Filtrer les Évènements</h2>
+        <div class="filtre_categorie">
+            <label for="filtre_categorie">Catégorie :</label>
+            <select name="filtre_categorie" id="filtre_categorie">
+                <option value="">Toutes</option>
+                <option value="Musique">Musique</option>
+                <option value="Sport">Sport</option>
+                <option value="Culture">Culture</option>
+                <option value="Technologie">Technologie</option>
+                <option value="Célébration">Célébration</option>
+                <option value="Autre">Autre</option>
+            </select>
+        </div>
+        <button id="bouton_filtrer" class="boutonFormulaire">Appliquer le filtre</button>
+    </div>
+</main>
+<footer>
+       <div class="pied_de_page">
+            <div>
+                <u><h4>Gestion des Évènements</h4></u>
+                <ul>
+                    <li><a href="/src/pages/CreerEvenement.html">Créer un Évènement</a></li>
+                    <li><a href="/src/pages/ListerEvenement.html">Lister les Évènements</a></li>
+                    <li><a href="/src/pages/ListerInscription.html">Lister les inscriptions</a></li>
+                    <li><a href="/src/pages/DetailEvenement.html">Détails évènement</a></li>
+                </ul>
+            </div>
+            <div>
+                <u><h4>Gestion des Utilisateurs</h4></u>
+                <ul>
+                    <li><a href="/src/pages/Inscrire.html">S'inscrire</a></li>
+                    <li><a href="/src/pages/ListerUtilisateur.html">Lister les Utilisateurs</a></li>
+                </ul>
+            </div>
+        </div>
+        <p>&copy; 2025 Evenia. Tous droits réservés.</p>
+    </footer>
+    <script type="module" src="/dist/main.js"></script>
+</body>
+</html>

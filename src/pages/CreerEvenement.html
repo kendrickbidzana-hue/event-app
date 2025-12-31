@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="icon" href="/src/pages/icon/logo EVENIA.jpeg" type="image/png">
+    <title>Création d'un évènement</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li id="logoSite"><a href="/index.html">😎EVENIA</a></li>
+                <li class="menu"><a href="/src/pages/ListerEvenement.html">Lister les évènements</a></li>
+                <li class="menu"><a href="/src/pages/ListerUtilisateur.html">Lister les Utilisateurs</a></li>
+                <li class="menu"><a href="/src/pages/ListerInscription.html">Lister les inscriptions</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Créer un Évènement</h1>
+        <form id="formulaire_création">
+            <div>
+                <label for="eventTitle">Titre de l'évènement :</label>
+                <input type="text" id="eventTitle" name="eventTitle" required = "true">
+            </div>
+            <div>
+                <label for="eventDescription">Description de l'évènement :</label>
+                <textarea id="eventDescription" name="eventDescription" required></textarea>
+            </div>
+            <div>
+                <label for="eventDate">Date de l'évènement :</label>
+                <input type="date" id="eventDate" name="eventDate" required>
+            </div>
+            <div>
+                <label for="eventLocation">Lieu de l'évènement :</label>
+                <input type="text" id="eventLocation" name="eventLocation" required>
+            </div>
+            <div>
+                <label for="eventCategory">Catégorie de l'évènement :</label>
+                <select name="eventCategory" id="eventCategory" required>
+                    <option value="Conférence">Musique</option>
+                    <option value="Sport">Sport</option>
+                    <option value="Culture">Culture</option>
+                    <option value="Technologie">Technologie</option>
+                    <option value="Célébration">Célébration</option>
+                    <option value="Autre">Autre</option>
+                </select>
+            </div>
+            <div>
+                <label for="eventCapacity">Capacité Maximal de Participant   :</label>
+                <input type="number" id="eventCapacity" name="eventCapacity" required>
+            </div>
+            <div class="bouton-formulaire">
+                <button id="bouton_creation_formulaire" class="boutonFormulaire" type="submit">Créer l'évènement</button>
+                <button id="formulaire-bouton-annuler" class="boutonFormulaire" type="reset">Annuler l'évènement</button>
+            </div>
+        </form>
+    </main>
+    <footer>
+        <div class="pied_de_page">
+            <div>
+                <u><h4>Gestion des Évènements</h4></u>
+                <ul>
+                    <li><a href="/src/pages/CreerEvenement.html">Créer un Évènement</a></li>
+                    <li><a href="/src/pages/ListerEvenement.html">Lister les Évènements</a></li>
+                    <li><a href="/src/pages/ListerInscription.html">Lister les inscriptions</a></li>
+                    <li><a href="/src/pages/DetailEvenement.html">Détails évènement</a></li>
+                </ul>
+            </div>
+            <div>
+                <u><h4>Gestion des Utilisateurs</h4></u>
+                <ul>
+                    <li><a href="/src/pages/Inscrire.html">S'inscrire</a></li>
+                    <li><a href="/src/pages/ListerUtilisateur.html">Lister les Utilisateurs</a></li>
+                </ul>
+            </div>
+        </div>
+        <p>&copy; 2025 Evenia. Tous droits réservés.</p>
+    </footer>
+    <script type="module" src="/dist/main.js"></script>
+</body>
+</html>

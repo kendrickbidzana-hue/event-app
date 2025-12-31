@@ -1,0 +1,12 @@
+{
+  "name": "event-app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "keywords": [],
+  "author": "Onanina Bidzana Kendrick Frank",
+  "license": "ISC",
+  "description": "Projet TypeScript de fin d'année"
+}

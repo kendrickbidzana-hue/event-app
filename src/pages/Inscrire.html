@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styles/main.css">
+    <link rel="icon" href="/src/pages/icon/logo EVENIA.jpeg" type="image/png">
+    <title>Inscription</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li id="logoSite"><a href="/index.html">😎EVENIA</a></li>
+                <li class="menu"><a href="/index.html">Acceuil</a></li>
+                <li class="menu"><a href="/src/pages/ListerEvenement.html">Voir les évènements</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Inscription Utilisateur</h1>
+        <form id="formulaire_inscription">
+            <div>
+                <label for="username">Nom d'utilisateur :</label>
+                <input type="text" id="username" name="username" required>
+            </div>
+            <div>
+                <label for="email">Email institutionnel :</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div>
+                <label for="password">Mot de passe :</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <div>
+                <label for="eventChoice">Choisissez un évènement :</label>
+                <select name="eventChoice" id="eventChoice"></select>
+            </div>
+            <div class="bouton-formulaire">
+                <button id="bouton_s'inscrire" class="boutonFormulaire" type="submit">S'inscrire</button>
+                <button id="formulaire-bouton-annuler" class="boutonFormulaire" type="reset">Annuler</button>
+            </div>
+        </form>
+    </main>
+    <footer>
+       <div class="pied_de_page">
+            <div>
+                <u><h4>Gestion des Évènements</h4></u>
+                <ul>
+                    <li><a href="/src/pages/CreerEvenement.html">Créer un Évènement</a></li>
+                    <li><a href="/src/pages/ListerEvenement.html">Lister les Évènements</a></li>
+                    <li><a href="/src/pages/ListerInscription.html">Lister les inscriptions</a></li>
+                    <li><a href="/src/pages/DetailEvenement.html">Détails évènement</a></li>
+                </ul>
+            </div>
+            <div>
+                <u><h4>Gestion des Utilisateurs</h4></u>
+                <ul>
+                    <li><a href="/src/pages/Inscrire.html">S'inscrire</a></li>
+                    <li><a href="/src/pages/ListerUtilisateur.html">Lister les Utilisateurs</a></li>
+                </ul>
+            </div>
+        </div>
+        <p>&copy; 2025 Evenia. Tous droits réservés.</p>
+    </footer>
+    <script type="module" src="/dist/main.js" defer></script>
+</body>
+</html>

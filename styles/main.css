@@ -1,0 +1,349 @@
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    padding-bottom: 80px;
+    min-height: 100vh;
+    background: linear-gradient(
+    270deg,
+  #242830,
+  #2a2f4f,
+  #50376e,
+  #1c1f26
+  );
+  background-size: 1000% 1000%;
+  animation: gradientScroll 30s ease infinite;
+}
+
+@keyframes gradientScroll {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+header {
+    background-color: #333;
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    background: linear-gradient(
+    270deg,
+  #1c1f26,
+  #2a2f4f,
+  #3b2f4a,
+  #1c1f26
+  );
+  background-size: 600% 600%;
+  animation: gradientScroll 30s ease infinite;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+nav ul li {
+    display: inline-block;
+    margin-right: 1rem;;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    display: block;
+    padding: 0.5rem;
+    margin-left: 10px;
+}
+nav ul li a:hover {
+    text-decoration: underline;
+    color: orange;
+}
+.menu{
+    font-size: clamp(25px, 2vw, 20px);
+
+}
+#logoSite{
+    font-size: clamp(32px, 8vw, 50px);
+    margin-right: 50px;
+}
+
+main{
+    flex: 1;
+    padding: 1rem;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    padding: 1rem;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(
+    270deg,
+  #1c1f26,
+  #2a2f4f,
+  #3b2f4a,
+  #1c1f26
+  );
+}
+
+footer a {
+    color: #ffcc00;
+    text-decoration: none;
+}
+footer a:hover {
+    text-decoration: underline;
+}
+
+.pied_de_page{
+    bottom: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+/* ====================================== Index =====================================================*/
+
+h1{
+    color: white;
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 50px;
+}
+
+h2{
+    color:goldenrod;
+    text-align: center;
+}
+.vue, .vue2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10%;
+    margin-top: 10px;
+    padding: 20px;
+    background-color:#1c1f26;
+    border-radius: 20px;
+    justify-content: space-between;
+}
+.vue2{
+    justify-content: space-around;
+}
+
+img{
+    border-radius: 10px;
+    max-width: 100%;
+    height: auto;
+}
+
+.vue div{
+    padding: 20px;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+.vue2 div{
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-sizing: border-box;
+}
+.boutonIndex{
+    background-color: goldenrod;
+    border: none;
+    margin-right: 0px;
+    padding: 50px 150px;
+    border-radius: 50px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 30px;
+}
+ .boutonIndex:hover{
+    background-color: rgba(160, 121, 22, 0.986);
+    transform: scale(1.05);
+    transition: all 0.3s ease-in-out;
+}
+
+/* ======================================== Création_Evenement ================================================*/
+
+#formulaire_création{
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #1c1f26;
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+    margin-bottom: 40px;
+}
+
+label{
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+input, textarea, select{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+button{
+    background-color: goldenrod;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgba(160, 121, 22, 0.986);
+    transform: scale(1.05);
+    transition: all 0.3s ease-in-out;
+}   
+
+#formulaire-bouton-annuler{
+    background-color: red;
+}
+
+.boutonFormulaire{
+    margin-right: 20px ;
+}
+.bouton-formulaire{
+    text-align: center;
+}
+/* Obliger le remplissage de tous les champs du formulaire avec un script */
+
+
+/* ================================== LISTE DES ÉVÈNEMENTS ==================================  */
+.table-container{
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #1c1f26;
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+    margin-bottom: 40px;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    color: white;
+    font-weight: bolder;
+}
+th, td{
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ccc;
+}
+th{
+    background-color: #333;
+}
+tr:hover{
+    background-color: #444;
+}
+.filtre{
+    margin-bottom: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    background-color: #242830;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* ================================== FORMULAIRE D'INSCRIPTION ================================== */
+
+#formulaire_inscription{
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #1c1f26;
+    padding: 20px;
+    border-radius: 10px;
+    color: white;
+    margin-bottom: 40px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header {
+        padding: 0.75rem;
+    }
+
+    nav ul li {
+        margin-right: 0.5rem;
+    }
+
+    nav ul li a {
+        padding: 0.4rem 0.6rem;
+        font-size: 14px;
+    }
+
+    #logoSite {
+        font-size: clamp(28px, 7vw, 40px);
+    }
+
+    footer {
+        padding: 0.75rem;
+        font-size: 14px;
+    }
+}
+
+
+
+
+@media (max-width: 480px) {
+    body {
+        padding-bottom: 100px;
+    }
+
+    header {
+        padding: 0.5rem;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+
+    nav ul li {
+        margin-right: 0;
+        width: 100%;
+    }
+
+    nav ul li a {
+        padding: 0.5rem;
+        font-size: 13px;
+        text-align: center;
+    }
+
+    #logoSite {
+        font-size: clamp(24px, 6vw, 32px);
+    }
+
+    footer {
+        padding: 0.5rem;
+        font-size: 12px;
+        position: relative;
+        position: fixed;
+    }
+}
